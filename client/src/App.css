@@ -1,0 +1,20 @@
+.container { max-width: 600px; margin: 50px auto; font-family: sans-serif; color: #333; }
+h1 { text-align: center; color: #2563eb; }
+.add-form { display: flex; gap: 10px; margin-bottom: 20px; }
+.add-form input { flex: 1; padding: 10px 15px; border: 1px solid #ccc; border-radius: 8px; font-size: 16px; }
+.add-form button { padding: 10px 20px; background-color: #2563eb; color: white; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; }
+.habit-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.habit-item { display: flex; justify-content: space-between; align-items: center; padding: 15px; background: white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+.actions { display: flex; gap: 10px; }
+.actions button { padding: 8px 16px; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; }
+.actions button.done { background-color: #10b981; color: white; }
+.actions button:not(.done):not(.delete) { background-color: #e5e7eb; color: #333; }
+.actions button.delete { background-color: #fee2e2; color: #ef4444; }
+.auth-container { display: flex; justify-content: center; align-items: center; height: 100vh; background-color: #f3f4f6; }
+.auth-card { background: white; padding: 40px; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); width: 100%; max-width: 400px; }
+.auth-card h2 { text-align: center; margin-bottom: 24px; color: #111827; }
+.auth-card input { width: 100%; padding: 12px; margin-bottom: 16px; border: 1px solid #d1d5db; border-radius: 8px; box-sizing: border-box; }
+.auth-card button { width: 100%; padding: 12px; background: #2563eb; color: white; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; }
+.toggle-auth { text-align: center; margin-top: 16px; color: #2563eb; cursor: pointer; font-size: 14px; }
+.error-msg { color: #ef4444; text-align: center; margin-bottom: 16px; font-size: 14px; }
+.logout-btn { background: #fee2e2; color: #ef4444; border: none; padding: 8px 16px; border-radius: 8px; font-weight: bold; cursor: pointer; }
