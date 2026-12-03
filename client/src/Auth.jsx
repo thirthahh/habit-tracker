@@ -26,14 +26,23 @@ export default function Auth({ onLogin }) {
 
   return (
     <div className="auth-container">
-      <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="auth-card">
+      <motion.div 
+        initial={{ opacity: 0, y: 20 }} 
+        animate={{ opacity: 1, y: 0 }} 
+        className="auth-card"
+      >
         <h2>{isLogin ? "Welcome Back" : "Create an Account"}</h2>
+        
         {error && <p className="error-msg">{error}</p>}
+        
         <form onSubmit={handleSubmit}>
           <input type="email" placeholder="Email address" value={email} onChange={(e) => setEmail(e.target.value)} required />
           <input type="password" placeholder="Password" value={password} onChange={(e) => setPassword(e.target.value)} required />
-          <button type="submit" disabled={loading}>{loading ? "Loading..." : isLogin ? "Log In" : "Sign Up"}</button>
+          <motion.button whileTap={{ scale: 0.98 }} type="submit" disabled={loading}>
+            {loading ? "Please wait..." : isLogin ? "Log In" : "Sign Up"}
+          </motion.button>
         </form>
+        
         <p className="toggle-auth" onClick={() => setIsLogin(!isLogin)}>
           {isLogin ? "Don't have an account? Sign up" : "Already have an account? Log in"}
         </p>
